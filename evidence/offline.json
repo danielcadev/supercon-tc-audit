@@ -1,0 +1,302 @@
+{
+  "chrome": "Google Chrome 157.0.8103.78",
+  "node": "v22.23.1",
+  "cache": false,
+  "offline": true,
+  "net": [],
+  "errors": [],
+  "seen": [
+    {
+      "page": "LECTURA",
+      "width": 1366,
+      "scrollWidth": 1351,
+      "online": false,
+      "title": "Transferencia de la temperatura crítica · SuperCon",
+      "charts": [
+        {
+          "w": 329,
+          "ink": 21148
+        },
+        {
+          "w": 329,
+          "ink": 20983
+        },
+        {
+          "w": 329,
+          "ink": 18071
+        }
+      ],
+      "broken": 0
+    },
+    {
+      "page": "visor",
+      "width": 1366,
+      "scrollWidth": 1351,
+      "online": false,
+      "title": "Visor de predicciones · SuperCon",
+      "charts": [
+        {
+          "w": 509,
+          "ink": 39880
+        }
+      ],
+      "broken": 0,
+      "checks": {
+        "base": [
+          21263,
+          5.093140588682784
+        ],
+        "cu": [
+          10532,
+          41.189334900015666
+        ],
+        "nn": [
+          10532,
+          43.39341782187616
+        ],
+        "nul": [
+          10532,
+          29.092247270066043
+        ],
+        "locked": true,
+        "rep": [
+          10532,
+          39.737340858228215
+        ],
+        "grouped": [
+          10532,
+          41.59742641473736
+        ],
+        "reset": [
+          21263,
+          5.093140588682784
+        ],
+        "empty": 0,
+        "first": "1",
+        "second": "16",
+        "found": 1,
+        "linked": true,
+        "overflow": false
+      }
+    },
+    {
+      "page": "LECTURA",
+      "width": 390,
+      "scrollWidth": 390,
+      "online": false,
+      "title": "Transferencia de la temperatura crítica · SuperCon",
+      "charts": [
+        {
+          "w": 323,
+          "ink": 20561
+        },
+        {
+          "w": 323,
+          "ink": 20385
+        },
+        {
+          "w": 323,
+          "ink": 17585
+        }
+      ],
+      "broken": 0
+    },
+    {
+      "page": "visor",
+      "width": 390,
+      "scrollWidth": 390,
+      "online": false,
+      "title": "Visor de predicciones · SuperCon",
+      "charts": [
+        {
+          "w": 334,
+          "ink": 21703
+        }
+      ],
+      "broken": 0,
+      "checks": {
+        "base": [
+          21263,
+          5.093140588682784
+        ],
+        "cu": [
+          10532,
+          41.189334900015666
+        ],
+        "nn": [
+          10532,
+          43.39341782187616
+        ],
+        "nul": [
+          10532,
+          29.092247270066043
+        ],
+        "locked": true,
+        "rep": [
+          10532,
+          39.737340858228215
+        ],
+        "grouped": [
+          10532,
+          41.59742641473736
+        ],
+        "reset": [
+          21263,
+          5.093140588682784
+        ],
+        "empty": 0,
+        "first": "1",
+        "second": "16",
+        "found": 1,
+        "linked": true,
+        "overflow": false
+      }
+    },
+    {
+      "page": "LECTURA",
+      "width": 320,
+      "scrollWidth": 320,
+      "online": false,
+      "title": "Transferencia de la temperatura crítica · SuperCon",
+      "charts": [
+        {
+          "w": 259,
+          "ink": 14380
+        },
+        {
+          "w": 259,
+          "ink": 14229
+        },
+        {
+          "w": 259,
+          "ink": 12480
+        }
+      ],
+      "broken": 0
+    },
+    {
+      "page": "visor",
+      "width": 320,
+      "scrollWidth": 320,
+      "online": false,
+      "title": "Visor de predicciones · SuperCon",
+      "charts": [
+        {
+          "w": 270,
+          "ink": 15412
+        }
+      ],
+      "broken": 0,
+      "checks": {
+        "base": [
+          21263,
+          5.093140588682784
+        ],
+        "cu": [
+          10532,
+          41.189334900015666
+        ],
+        "nn": [
+          10532,
+          43.39341782187616
+        ],
+        "nul": [
+          10532,
+          29.092247270066043
+        ],
+        "locked": true,
+        "rep": [
+          10532,
+          39.737340858228215
+        ],
+        "grouped": [
+          10532,
+          41.59742641473736
+        ],
+        "reset": [
+          21263,
+          5.093140588682784
+        ],
+        "empty": 0,
+        "first": "1",
+        "second": "16",
+        "found": 1,
+        "linked": true,
+        "overflow": false
+      }
+    },
+    {
+      "page": "LECTURA",
+      "width": 768,
+      "scrollWidth": 753,
+      "online": false,
+      "title": "Transferencia de la temperatura crítica · SuperCon",
+      "charts": [
+        {
+          "w": 200,
+          "ink": 9245
+        },
+        {
+          "w": 200,
+          "ink": 9229
+        },
+        {
+          "w": 200,
+          "ink": 8219
+        }
+      ],
+      "broken": 0
+    },
+    {
+      "page": "visor",
+      "width": 768,
+      "scrollWidth": 753,
+      "online": false,
+      "title": "Visor de predicciones · SuperCon",
+      "charts": [
+        {
+          "w": 300,
+          "ink": 18247
+        }
+      ],
+      "broken": 0,
+      "checks": {
+        "base": [
+          21263,
+          5.093140588682784
+        ],
+        "cu": [
+          10532,
+          41.189334900015666
+        ],
+        "nn": [
+          10532,
+          43.39341782187616
+        ],
+        "nul": [
+          10532,
+          29.092247270066043
+        ],
+        "locked": true,
+        "rep": [
+          10532,
+          39.737340858228215
+        ],
+        "grouped": [
+          10532,
+          41.59742641473736
+        ],
+        "reset": [
+          21263,
+          5.093140588682784
+        ],
+        "empty": 0,
+        "first": "1",
+        "second": "16",
+        "found": 1,
+        "linked": true,
+        "overflow": false
+      }
+    }
+  ]
+}

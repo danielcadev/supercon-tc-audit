@@ -1,0 +1,7 @@
+{
+  "limit_bytes": 2000000000,
+  "peak_sampled_bytes": 326651904,
+  "interval_seconds": 0.25,
+  "measurement": "max(allocated, apparent); includes setup, experiment, reporting and browser tests",
+  "failed_browser_attempts": "First two failed at Chrome startup due to Unix socket path length. TMPDIR shortened via /proc/<node pid>/cwd/.tmp pointing to the project. Both subsequent runs passed."
+}

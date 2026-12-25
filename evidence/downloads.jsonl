@@ -1,0 +1,11 @@
+{"url": "https://pypi.org/pypi/numpy/2.4.2/json", "before": 12288, "cap": 5000000, "header": 68419, "received": 68419, "after": 81920}
+{"url": "https://pypi.org/pypi/scipy/1.17.1/json", "before": 86016, "cap": 5000000, "header": 115626, "received": 115626, "after": 204800}
+{"url": "https://pypi.org/pypi/scikit-learn/1.8.0/json", "before": 204800, "cap": 5000000, "header": 44007, "received": 44007, "after": 249856}
+{"url": "https://pypi.org/pypi/joblib/1.5.3/json", "before": 249856, "cap": 5000000, "header": 7802, "received": 7802, "after": 258048}
+{"url": "https://pypi.org/pypi/threadpoolctl/3.6.0/json", "before": 258048, "cap": 5000000, "header": 16549, "received": 16549, "after": 278528}
+{"url": "https://archive.ics.uci.edu/static/public/464/superconductivty+data.zip", "before": 278528, "cap": 12000000, "header": 0, "received": 8300005, "after": 8581120}
+{"url": "https://files.pythonhosted.org/packages/5d/6c/7f237821c9642fb2a04d2f1e88b4295677144ca93285fd76eff3bcba858d/numpy-2.4.2-cp314-cp314-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl", "before": 8581120, "cap": 16611738, "header": 16611738, "received": 16611738, "after": 25194496}
+{"url": "https://files.pythonhosted.org/packages/0b/2e/7eea398450457ecb54e18e9d10110993fa65561c4f3add5e8eccd2b9cd41/scipy-1.17.1-cp314-cp314-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl", "before": 25194496, "cap": 35221333, "header": 35221333, "received": 35221333, "after": 60416000}
+{"url": "https://files.pythonhosted.org/packages/b8/cb/861b41341d6f1245e6ca80b1c1a8c4dfce43255b03df034429089ca2a2c5/scikit_learn-1.8.0-cp314-cp314-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl", "before": 60416000, "cap": 8923223, "header": 8923223, "received": 8923223, "after": 69341184}
+{"url": "https://files.pythonhosted.org/packages/7b/91/984aca2ec129e2757d1e4e3c81c3fcda9d0f85b74670a094cc443d9ee949/joblib-1.5.3-py3-none-any.whl", "before": 69341184, "cap": 309071, "header": 309071, "received": 309071, "after": 69652480}
+{"url": "https://files.pythonhosted.org/packages/32/d5/f9a850d79b0851d1d4ef6456097579a9005b31fea68726a4ae5f2d82ddd9/threadpoolctl-3.6.0-py3-none-any.whl", "before": 69652480, "cap": 18638, "header": 18638, "received": 18638, "after": 69672960}

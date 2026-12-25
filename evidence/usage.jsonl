@@ -1,0 +1,8 @@
+{"stage": "setup", "utc": "2026-12-25T05:05:31.056180+00:00", "initial": 12288, "peak_sampled": 279789568, "end": 279789568, "status": 0}
+{"stage": "audit", "utc": "2026-12-25T05:07:44.178223+00:00", "initial": 279822336, "peak_sampled": 308879360, "end": 308879360, "status": 0}
+{"stage": "report", "utc": "2026-12-25T05:19:12.313660+00:00", "initial": 308879360, "peak_sampled": 322076672, "end": 322076672, "status": 0}
+{"stage": "offline", "utc": "2026-12-25T05:19:16.825015+00:00", "initial": 322076672, "peak_sampled": 322138112, "end": 322138112, "status": 1}
+{"stage": "offline", "utc": "2026-12-25T05:19:26.603419+00:00", "initial": 322138112, "peak_sampled": 322199552, "end": 322195456, "status": 1}
+{"stage": "offline", "utc": "2026-12-25T05:19:32.337508+00:00", "initial": 322195456, "peak_sampled": 326651904, "end": 324354048, "status": 0}
+{"stage": "report", "utc": "2026-12-25T05:20:16.997375+00:00", "initial": 324354048, "peak_sampled": 324354048, "end": 324354048, "status": 0}
+{"stage": "offline", "utc": "2026-12-25T05:20:21.524324+00:00", "initial": 324354048, "peak_sampled": 326647808, "end": 324341760, "status": 0}

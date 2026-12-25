@@ -1,0 +1,39 @@
+<h1>Explora las predicciones de T<sub>c</sub></h1>
+<p class="lead">Compara la temperatura registrada y la predicha para cada fila de prueba. Cambia la partición para ver qué ocurre cuando el modelo pierde acceso a una composición o una familia.</p>
+<div class="controls">
+<label>Partición<select id="design"><option value="A">Por fila</option><option value="G">Por composición</option><option value="F">Sin la familia</option></select></label>
+<label>Familia<select id="family"><option value="-1">Todas</option></select></label>
+<label>Predictor<select id="model"><option value="ET">ExtraTrees</option><option value="Median">Mediana</option><option value="NN">Vecino</option><option value="Null">Nulo permutado</option></select></label>
+<label>Semilla<select id="seed"><option>173</option><option>947</option><option>2027</option></select></label>
+<label>Fórmula UCI<input id="query" type="search" placeholder="Contiene…" autocomplete="off" size="12"></label>
+<button id="reset">Restablecer</button>
+</div>
+<div class="plotview">
+<figure class="panel">
+<canvas id="chart" width="500" height="500" aria-label="Temperatura predicha frente a la registrada. La tabla inferior ofrece los valores."></canvas>
+<figcaption id="point" aria-live="polite"></figcaption>
+</figure>
+<aside>
+<div id="count" aria-live="polite"></div>
+<div class="readout" id="mae"></div>
+<p class="hint" id="ci"></p>
+<dl id="stats">
+<div><dt>RMSE</dt><dd id="rmse"></dd></div>
+<div><dt>Sesgo</dt><dd id="bias"></dd></div>
+<div><dt>R²</dt><dd id="r2"></dd></div>
+<div><dt>Clave en entrenamiento</dt><dd id="overlap"></dd></div>
+<div><dt>Distancia mediana</dt><dd id="tv"></dd></div>
+<div><dt>Distancia ≤ 0,01</dt><dd id="close"></dd></div>
+</dl>
+<p id="meaning"></p>
+<p class="hint">La diagonal indica acierto exacto. Por debajo, el modelo subestima. El sesgo es la media de predicción menos referencia. La distancia es la mitad de la suma de diferencias absolutas entre fracciones atómicas.</p>
+</aside>
+</div>
+<section>
+<h2>Registros de prueba</h2>
+<p class="hint">Las filas siguen el orden de <code>unique_m.csv</code>, desde 1. La búsqueda distingue mayúsculas y usa el texto original, que puede diferir de la fórmula reducida. Los índices de grupo y pliegue comienzan en 0.</p>
+<div class="tbl" tabindex="0" role="region" aria-label="Registros, desplazamiento horizontal">
+<table><thead><tr><th>Fila</th><th>Fórmula</th><th>Referencia K</th><th>Predicción K</th><th>Error abs. K</th><th>Distancia</th><th>Grupo</th><th>Pliegue</th></tr></thead><tbody id="records"></tbody></table>
+</div>
+<div class="pager"><button id="prev">Anterior</button><output id="page"></output><button id="next">Siguiente</button></div>
+</section>
